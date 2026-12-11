@@ -1,7 +1,7 @@
 package com.serilum.barebackhorseriding;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.barebackhorseriding.forge.config.IntegrateForgeConfig;
 import com.serilum.barebackhorseriding.forge.events.ForgeRidingEvent;
 import com.serilum.barebackhorseriding.util.Reference;

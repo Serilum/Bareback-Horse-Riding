@@ -2,7 +2,7 @@ package com.serilum.barebackhorseriding.events;
 
 import com.serilum.barebackhorseriding.config.ConfigHandler;
 import com.serilum.barebackhorseriding.util.Util;
-import com.natamus.collective.functions.ItemFunctions;
+import com.serilum.collective.functions.ItemFunctions;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.ItemTags;
