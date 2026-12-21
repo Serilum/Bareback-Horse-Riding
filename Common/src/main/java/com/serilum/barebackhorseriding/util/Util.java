@@ -6,6 +6,7 @@ import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.animal.horse.AbstractHorse;
 import net.minecraft.world.entity.animal.horse.Horse;
+import net.minecraft.world.entity.animal.horse.Llama;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 
@@ -15,7 +16,16 @@ public class Util {
 	}
 
 	public static boolean isActuallyWearingASaddle(AbstractHorse abstractHorse) {
+		if (abstractHorse instanceof Llama llama) {
+			return llama.getSwag() != null;
+		}
+
 		return EntityFunctions.getAbstractHorseEntityFlagResult(abstractHorse, 4);
+	}
+
+	public static boolean isRiddenByAMob(AbstractHorse abstractHorse) {
+		Entity firstPassenger = abstractHorse.getFirstPassenger();
+		return firstPassenger != null && !(firstPassenger instanceof Player);
 	}
 
 	public static void giveSlowness(Player player) {
